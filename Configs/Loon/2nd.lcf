@@ -1,0 +1,93 @@
+# 2nd Loon Configuration
+# Update: 2026-11-28
+# Authors: Admin
+
+[General]
+
+[Remote Proxy]
+
+[Proxy Group]
+Proxy = select,ALL_Filter,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/Qure/Color/Proxy.png
+Apple = select,DIRECT,Proxy,HK,TW,SG,JP,KR,US,EU,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/Qure/Color/Apple.png
+PlayStation = select,DIRECT,Proxy,HK,TW,SG,JP,KR,US,EU,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/PNG/PlayStation.png
+Steam = select,DIRECT,Proxy,HK,TW,SG,JP,KR,US,EU,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/PNG/Steam.png
+Nintendo = select,DIRECT,Proxy,HK,TW,SG,JP,KR,US,EU,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/Qure/Color/Nintendo.png
+BiliBili = select,DIRECT,Proxy,HK,TW,SG,JP,KR,US,EU,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/PNG/BiliBili.png
+Spotify = select,DIRECT,Proxy,HK,TW,SG,JP,KR,US,EU,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/PNG/Spotify.png
+TikTok = select,DIRECT,Proxy,HK,TW,SG,JP,KR,US,EU,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/Qure/Color/TikTok.png
+Google = select,Proxy,HK,TW,SG,JP,KR,US,EU,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/PNG/Google.png
+AI = select,Proxy,HK,TW,SG,JP,KR,US,EU,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/Qure/Color/AI.png
+GitHub = select,DIRECT,Proxy,HK,TW,SG,JP,KR,US,EU,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/Qure/Color/GitHub.png
+Discord = select,Proxy,HK,TW,SG,JP,KR,US,EU,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/PNG/Discord.png
+Meta = select,Proxy,HK,TW,SG,JP,KR,US,EU,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/PNG/Meta.png
+Telegram = select,Proxy,HK,TW,SG,JP,KR,US,EU,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/PNG/Telegram.png
+X = select,Proxy,HK,TW,SG,JP,KR,US,EU,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/Qure/Color/X.png
+Twitch = select,Proxy,HK,TW,SG,JP,KR,US,EU,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/PNG/Twitch.png
+Soop = select,Proxy,HK,TW,SG,JP,KR,US,EU,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/Qure/Color/AfreecaTV.png
+Patreon = select,Proxy,HK,TW,SG,JP,KR,US,EU,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/PNG/Patreon-badge.png
+ACG = select,Proxy,HK,TW,SG,JP,KR,US,EU,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/PNG/Pixiv.png
+Porn = select,Proxy,HK,TW,SG,JP,KR,US,EU,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/Qure/Color/Pornhub.png
+HK = select,HK_Filter,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/PNG/HK.png
+TW = select,TW_Filter,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/PNG/TW.png
+SG = select,SG_Filter,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/PNG/SG.png
+JP = select,JP_Filter,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/PNG/JP.png
+KR = select,KR_Filter,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/PNG/KR.png
+US = select,US_Filter,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/PNG/US.png
+EU = select,EU_Filter,img-url = https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Icons/PNG/EU.png
+
+[Remote Filter]
+ALL_Filter = NameRegex, FilterKey = ".*"
+HK_Filter = NameRegex, FilterKey = "(?i)(港|HK|Hong)"
+TW_Filter = NameRegex, FilterKey = "(?i)(台|TW|Tai)"
+SG_Filter = NameRegex, FilterKey = "(?i)(新加坡|坡|狮城|SG|Singapore)"
+JP_Filter = NameRegex, FilterKey = "(?i)(日本|川日|东京|大阪|泉日|埼玉|沪日|深日|JP|Japan)"
+KR_Filter = NameRegex, FilterKey = "(?i)(KR|Korea|KOR|首尔|韩|韓)"
+US_Filter = NameRegex, FilterKey = "(?i)(美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States)"
+EU_Filter = NameRegex, FilterKey = "(?i)(德国|英国|法国|Germany|United Kingdom|France|DE|UK|FR)"
+
+[Rule]
+DOMAIN-SUFFIX,em.mesl.cloud,DIRECT
+DOMAIN-SUFFIX,meslcloud.com,Proxy
+DOMAIN-SUFFIX,githubusercontent.com,Proxy
+IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
+IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+IP-CIDR,169.254.0.0/16,DIRECT,no-resolve
+IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+IP-CIDR,198.18.0.0/15,DIRECT,no-resolve
+IP-CIDR,224.0.0.0/4,DIRECT,no-resolve
+IP-CIDR,255.255.255.255/32,DIRECT,no-resolve
+IP-CIDR6,::1/128,DIRECT,no-resolve
+IP-CIDR6,fc00::/7,DIRECT,no-resolve
+IP-CIDR6,fe80::/10,DIRECT,no-resolve
+GEOIP,JP,JP
+GEOIP,CN,DIRECT
+FINAL,Proxy
+
+[Remote Rule]
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ios_rule_script/Loon/Apple.list, policy=Apple, tag=Apple, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ios_rule_script/Loon/Apple_Domain.list, policy=Apple, tag=Apple, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ios_rule_script/Loon/PlayStation.list, policy=PlayStation, tag=PlayStation, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ios_rule_script/Loon/Steam.list, policy=Steam, tag=Steam, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ios_rule_script/Loon/Nintendo.list, policy=Nintendo, tag=Nintendo, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ios_rule_script/Loon/BiliBili.list, policy=BiliBili, tag=BiliBili, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ios_rule_script/Loon/Spotify.list, policy=Spotify, tag=Spotify, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ios_rule_script/Loon/TikTok.list, policy=TikTok, tag=TikTok, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ios_rule_script/Loon/Google.list, policy=Google, tag=Google, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ios_rule_script/Loon/OpenAI.list, policy=AI, tag=OpenAI, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ios_rule_script/Loon/GitHub.list, policy=GitHub, tag=GitHub, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ios_rule_script/Loon/Discord.list, policy=Discord, tag=Discord, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ios_rule_script/Loon/Facebook.list, policy=Meta, tag=Facebook, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ios_rule_script/Loon/Instagram.list, policy=Meta, tag=Instagram, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ios_rule_script/Loon/Telegram.list, policy=Telegram, tag=Telegram, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ios_rule_script/Loon/Twitter.list, policy=X, tag=Twitter, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ios_rule_script/Loon/Twitch.list, policy=Twitch, tag=Twitch, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ruless/Loon/Soop.list, policy=Soop, tag=Soop, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ios_rule_script/Loon/Patreon.list, policy=Patreon, tag=Patreon, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ruless/Loon/ACG.list, policy=ACG, tag=ACG, enabled=true
+https://raw.githubusercontent.com/MarkiNgDz/NetToolkit/main/Rules/ruless/Loon/Porn.list, policy=Porn, tag=Porn, enabled=true
+
+[Rewrite]
+
+[Script]
